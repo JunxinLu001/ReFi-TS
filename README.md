@@ -96,7 +96,7 @@ If you use ReFi-TS in your research, please cite the manuscript.
 ```bibtex
 @unpublished{lu2026refits,
   title  = {Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection},
-  author = {Lu, Junxin and Zhu, Siyan and Tian, Xingjian and Fang, Zhijun and Sun, Shiliang and Zeng, Dan},
+  author = {Junxin, Lu and Siyan, Zhu and Xingjian, Tian and Zhijun, Fang and Shiliang, Sun and Dan, Zeng},
   year   = {2026},
   note   = {Manuscript},
   url    = {https://github.com/JunxinLu001/ReFi-TS}
